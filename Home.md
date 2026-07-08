@@ -14,6 +14,7 @@ responds to the machine it runs on.
 
 ## Start Here
 
+- [Getting Started](Getting_Started) — install, run, and read the UI in your first hour
 - [What is Orrin?](What_is_Orrin)
 - [The Cognitive Loop](The_Cognitive_Loop)
 - [Quick Navigation Guide](Quick_Navigation_Guide)
@@ -60,19 +61,23 @@ responds to the machine it runs on.
 - [Running with Docker](Running_with_Docker)
 - [Remote Access & Tunneling](Remote_Access_Tunneling)
 - [Desktop Packaging](Desktop_Packaging)
+- [Security Model](Security_Model)
 - [Benchmarks and Verification](Benchmarks_and_Verification)
+- [Troubleshooting](Troubleshooting)
 - [Debugging Memory Issues](Debugging_Memory_Issues)
 
 ## Development
 
+- [Contributing](Contributing)
 - [Cognition Module](Cognition_Module)
 - [Writing a Custom Cognitive Function](Writing_Custom_Cognitive_Function)
 - [Extending Symbolic Operations](Extending_Symbolic_Operations)
 - [Adding a Custom Peer](Adding_Custom_Peer)
 - [Tuning Control Signals](Tuning_Control_Signals)
 
-## Research
+## Project
 
+- [Roadmap & Status](Roadmap_and_Status)
 - [Scientific Foundations](Scientific_Foundations)
 
 Source and maintenance: this wiki's source of truth is `docs/wiki/` in the main repository
