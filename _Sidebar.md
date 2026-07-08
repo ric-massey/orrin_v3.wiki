@@ -10,6 +10,7 @@
 ### Architecture
 - [Cognitive Loop](The_Cognitive_Loop)
 - [Workspace & Ignition](Workspace_and_Ignition)
+- [Binding & Writeback](Binding_and_Workspace_Writeback)
 - [Thinking & Action Selection](Thinking_Action_Selection)
 - [Learning & Adaptation](Learning_and_Adaptation)
 
@@ -20,15 +21,28 @@
 - [Symbolic Reasoning](Symbolic_Reasoning)
 - [Peers](Peers)
 - [Host Coupling](Host_Coupling)
+- [LLM Integration](LLM_Integration)
 
-### Operations
+### Production & Expression
+- [Effect Ledger](Production_and_Effect_Ledger)
+- [Quality Standard](Quality_Standard)
+- [Expression Membrane](Expression_Membrane)
+- [Self-Code](Self_Code_and_Extension)
+- [Native Language Model](Native_Language_Model)
+- [Existence & Lifecycle](Existence_and_Lifecycle)
+
+### UI & Operations
+- [Face & Brain UI](Face_and_Brain_UI)
+- [Backend Telemetry](Backend_Telemetry)
 - [Configuration](Configuration_Reference)
 - [Docker](Running_with_Docker)
-- [Backend Telemetry](Backend_Telemetry)
+- [Remote Access](Remote_Access_Tunneling)
+- [Desktop Packaging](Desktop_Packaging)
 - [Benchmarks](Benchmarks_and_Verification)
 - [Debugging Memory](Debugging_Memory_Issues)
 
 ### Development
 - [Cognition Module](Cognition_Module)
 - [Custom Cognitive Function](Writing_Custom_Cognitive_Function)
+- [Extending Symbolic Ops](Extending_Symbolic_Operations)
 - [Custom Peer](Adding_Custom_Peer)
